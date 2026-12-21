@@ -1,0 +1,11 @@
+{
+  "accountHolder": "Aarav Deshmukh",
+  "accountNumber": "CP-2026-4410",
+  "balance": 12450.75,
+  "currency": "INR",
+  "recentTransactions": [
+    { "id": "TXN-101", "merchant": "Campus Canteen", "amount": -180.00, "date": "2026-12-19" },
+    { "id": "TXN-102", "merchant": "Library Fee Refund", "amount": 500.00, "date": "2026-12-20" },
+    { "id": "TXN-103", "merchant": "Bookstore", "amount": -620.50, "date": "2026-12-21" }
+  ]
+}
