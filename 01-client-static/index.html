@@ -1,1 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusPay — Account Summary (Unit I)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>CampusPay</h1>
+      <p class="subtitle">Unit I Demo: Static HTML + CSS + AJAX (JSON)</p>
+    </header>
+
+    <section class="summary">
+      <p>Account Holder: <strong id="holder">—</strong></p>
+      <p>Account No: <strong id="acc-no">—</strong></p>
+      <p class="balance">Balance: <strong id="balance">—</strong></p>
+      <button id="load-btn">Load Account Data (AJAX)</button>
+    </section>
+
+    <section>
+      <h2>Recent Transactions</h2>
+      <ul id="tx-list" class="tx-list">
+        <li class="muted">Click the button above to fetch JSON without reloading.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
 
